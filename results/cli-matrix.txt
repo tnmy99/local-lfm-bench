@@ -1,0 +1,4 @@
+ub64: Generation: 145.1 t/s
+ub256: Generation: 145.3 t/s
+fa-off: Generation: 150.1 t/s
+draft-q4: Generation: 148.0 t/s

@@ -1,0 +1,2 @@
+temp 0: Generation: 132.0 t/s
+temp 0.1: Generation: 127.0 t/s
