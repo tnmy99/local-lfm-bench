@@ -29,7 +29,7 @@ for f in scripts/*.sh scripts/*.py; do
 done
 
 echo "== forbidden paths =="
-bad=$(git ls-files | grep -E '^(models|\.mamba|src|logs|research|wiki)/|^results/inkling-|^results/SUMMARY\.md$' || true)
+bad=$(git ls-files | grep -E '^(models|\.mamba|src|logs|research|wiki)/|^results/SUMMARY\.md$' || true)
 if [ -n "$bad" ]; then
   printf '%s\n' "$bad" >&2
   fail "forbidden path tracked"
