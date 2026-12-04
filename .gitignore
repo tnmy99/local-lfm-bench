@@ -5,14 +5,9 @@ models/
 src/
 logs/
 
-# Working notes and the paper wiki are not part of the public bench
+# Working notes and logs are not part of the published bench
 research/
 wiki/
-
-# Inkling 2 Mini experiment (in progress, separate from the LFM3 numbers)
-results/inkling-*
-
-# Working log kept local; README carries the public write-up
 results/SUMMARY.md
 results/_vram_probe.jsonl
 

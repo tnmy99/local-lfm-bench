@@ -137,9 +137,6 @@ model from Hugging Face. Speculative-decoding scripts: `scripts/spec_probe.sh` a
 
 - Model weights and the llama.cpp source tree (downloaded by `bootstrap.sh`).
 - The local build environment (`models/`, `.mamba/`, `src/`, `logs/`).
-- Research notes and the paper wiki.
-- A separate **Inkling 2 Mini** experiment on the same laptop — still in progress, not part
-  of these numbers.
 
 ## Raw data
 
@@ -147,6 +144,8 @@ model from Hugging Face. Speculative-decoding scripts: `scripts/spec_probe.sh` a
 - `results/*.jsonl` — raw `llama-bench` rows (F16, Q8_0, CUDA A/B, flag sweeps).
 - `results/spec-*.json` — prompt/response dumps from the DSpark screening sweep.
 - `results/dspark-run*.json` — the spec-decoding runs.
+
+Model paths in the dumps are relative to the repo root; timings and outputs are untouched.
 
 ## License
 
